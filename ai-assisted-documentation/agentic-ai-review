@@ -1,31 +1,15 @@
 # Automated Governance via Agentic AI Code Reviews
 
-## 1. Architectural Strategy Overview
+## Architectural Strategy Overview
 To optimize review cycle speeds across expansive documentation updates, this project integrates an automated **Agentic AI Code Review Check** into our DevOps repository ecosystem. 
 
 When a writer opens a Pull Request, an autonomous workflow instance executes custom programmatic checks to lint text patterns, score readability, and ensure style guide compliance before a human editor steps in.
 
-## 2. Automated Pipeline Architecture
+## Automated Pipeline Architecture
 
-```text
-[Pull Request Opened]
-          │
-          ▼
-[Trigger Action: GitHub Webhook]
-          │
-          ▼
-[Agent Engine Initialization] (Injects rules, style guides, and PR diffs)
-          │
-          ▼
-[Multi-Agent Validation Check Gates]
-  ├── Sub-Agent A: Semantic & Readability Auditor
-  └── Sub-Agent B: UI String Sync Validator
-          │
-          ▼
-[Automated Feedback Generation] (Inline markdown comment drops on the PR)
-```
+![Automated Pipeline Flow](ai-assisted-documentation/agentic-ai-review.md)
 
-## 3. Sub-Agent Target Specializations
+## Sub-Agent Target Specializations
 
 ### Sub-Agent A: Semantic & Readability Auditor
 * **Task:** Analyzes added text lines for sentence length, clarity, and structural complexity.
