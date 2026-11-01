@@ -24,7 +24,7 @@ Documentation project created for an imaginary **OmniLib House** library system 
 
 [Project Overview](technical-writing/readme.md){:target="_blank"}
 
-- [Architecture Specification](technical-writing/architecture-spec.md){:target="_blank"}
+- [Architecture Specification](./technical-writing/architecture-spec.md){:target="_blank"}
 - [API Reference Guide](technical-writing/api-reference.md){:target="_blank"}
 - [Installation Guide](technical-writing/installation-ops-guide.md){:target="_blank"}
 - [User Guide](technical-writing/user-guide.md){:target="_blank"}
