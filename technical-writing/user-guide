@@ -1,3 +1,53 @@
-# User Guide Sample
+# User Guide: Enforcing Role-Based Multi-Factor Authentication (MFA)
+
+## 1. System Overview
+This user guide provides instructions for system administrators to activate, configure, and enforce Multi-Factor Authentication (MFA) within the Enterprise Control Panel. Implementing these steps safeguards cloud environments by requiring a secondary verification layer during user authentication.
+
+### Prerequisites
+Before initiating configuration, verify that the environment satisfies the following requirements:
+* The user account is assigned the `Global Administrator` role.
+* The organization is on an enterprise-tier subscription.
+* Authorized team members have access to a Time-Based One-Time Password (TOTP) application (e.g., Google Authenticator) on a mobile device.
+
+## 2. Configuring Global Identity Provider Settings
+
+The user must define global authentication channels before mandating security requirements for specific user roles.
+Perform the following steps:
+
+1. Authenticate and log into the **Enterprise Control Panel**.
+2. From the primary sidebar navigation menu, open **System Settings** > **Security Governance** > **Authentication Methods**.
+3. Locate the *Multi-Factor Configuration Options* block and switch the **MFA Master Toggle** to `ENABLED`.
+4. Choose a primary authentication method from the available options:
+   * **Authenticator Application (TOTP)** (Industry Standard / Recommended)
+   * **SMS Verification Gateway** (Requires an active, pre-configured communication channel link)
+5. Select **Save Policy Configuration**.
+
+### System State Validation
+After saving the changes, the internal system architecture updates its global authentication policies. Verify the operational status of the gateway by reviewing the following state response properties:
+
+```json
+{
+  "system_policy": {
+    "mfa_enforcement": "active",
+    "supported_verification_mechanisms": ["totp_app"],
+    "policy_updated_timestamp": "2026-11-01T12:00:00Z"
+  }
+}
+```
+
+## 3. Applying MFA Mandates to User Roles
+
+Once the global authentication settings are active, configure individual security requirements based on the organization's user groups.
+
+1. Navigate to **Identity & Access** > **Role Management Matrix**.
+2. Select the specific operational group to modify (for example, choose `Financial Administrator`).
+3. Scroll to the *Access Security Controls* panel and select the checkbox labeled **Mandate MFA for Session Initialization**.
+4. Define the **Onboarding Grace Window** (The default system setting is `48 hours`). This setting provides users with a dedicated timeframe to register their external device upon their next login attempt.
+5. Click **Apply Changes to Role**.
+
+> ⚠️ **Critical Operational Notice:** Setting the onboarding window to immediate enforcement will instantly drop all active, unverified sessions for the targeted user group. To prevent operational disruptions, coordinate this change with the internal engineering and support leads prior to deployment.
+
+
+
 
 [⬅ Back to Technical Writing](../README.md)
