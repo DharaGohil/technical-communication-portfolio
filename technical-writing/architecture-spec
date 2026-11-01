@@ -5,30 +5,7 @@ OmniLib House functions on a centralized relational network state engine integra
 
 ## Core Functional Subsystems
 
-```text
-     +--------------------------------------------------------+
-
-     |                  Central API Gateway                   |
-     +--------------------------------------------------------+
-
-         |                        |                       |
-         ▼                        ▼                       ▼
-+-----------------+      +-----------------+     +-----------------+
-
-| Inter-Library   |      | Decentralized   |     | Event Streaming |
-| Logistics Router|      | Custody Transfer|     | Subsystem (ESS) |
-|     (ILLR)      |      | Protocol (DCTP) |     +-----------------+
-+-----------------+      +-----------------+              |
-
-         |                        |                       ▼
-         +------------------------+------------> [Global CDN Buffers]
-         |
-         ▼
-+------------------------------------------------------------------+
-
-|               Central Relational Database Ledger                 |
-+------------------------------------------------------------------+
-```
+![OmniLib Architecture Diagram](assets/omnilib-arch-diagram.jpeg)
 
 ### A. Inter-Library Logistics Router (ILLR)
 The ILLR handles physical books dropped off outside their home branches. When a book native to *City A* is scanned into *City B*, the ILLR flags the book status as `In_Transit_Internal`. It then calculates inventory distribution needs across all network branches to decide whether the book should be shipped home or reassigned to a new city branch.
