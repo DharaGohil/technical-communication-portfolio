@@ -1,9 +1,9 @@
 # Corporate Knowledge Base Architecture Plan
 
-## 1. Executive Summary
+## Executive Summary
 This document outlines the strategic restructuring of our enterprise Knowledge Base (KB). The goal is to maximize self-service enablement, decrease duplicate content by 40%, and reduce customer support ticket volumes by routing users to verified, structurally sound technical solutions.
 
-## 2. Core Hierarchy & Information Architecture
+## Core Hierarchy & Information Architecture
 The KB is organized into four main functional pillars to support internal support engineers, external DevOps clients, and standard system administrators.
 
 ```text
@@ -22,7 +22,7 @@ Root Tier (Enterprise Cloud Platform)
     └── Webhook Integration Modules
 ```
 
-## 3. Article Metadata Standards
+## Article Metadata Standards
 To maintain cross-platform indexing capabilities, every knowledge base article must include the following YAML frontmatter:
 
 ```yaml
