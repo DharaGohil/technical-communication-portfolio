@@ -1,15 +1,16 @@
 # Developer Reference Guide: Core OmniLib House API
 
-This API endpoint reference focuses on executing real-time user-to-user physical asset swaps (DCTP) and managing inter-city cross-routing queries.
+This API endpoint reference focuses on executing real-time user-to-user physical asset swaps via the Decentralized Custody Transfer Protocol (DCTP) and managing inter-city cross-routing queries.
 
 ## 1. Gateway Security Configuration
 
-All platform integration interactions must pass explicit bearer signature variables inside your payload headers.
+All platform integration interactions must pass explicit bearer signature variables inside payload headers.
 
 ```http
 Authorization: Bearer <YOUR_SECRET_JSON_WEB_TOKEN>
 Content-Type: application/json
 ```
+
 
 ## 2. Generate Peer-to-Peer Transfer Token
 
@@ -23,7 +24,7 @@ Generates a time-locked, signed token enabling an immediate, decentralized physi
 | Variable Name | Type | Obligation | Description |
 | :--- | :--- | :--- | :--- |
 | `asset_id` | `string` | **Required** | The unique internal barcode identifier of the physical book. |
-| `current_holder_id` | `string` | **Required** | The account token of the individual giving up physical custody. |
+| `current_holder_id` | `string` | **Required** | The account token of the individual relinquishing physical custody. |
 
 #### Example Request Payload
 ```json
@@ -57,6 +58,7 @@ Returned if the target asset is already locked by a hold or is marked as missing
   }
 }
 ```
+
 
 ## 3. Multi-Language Execution Examples
 
