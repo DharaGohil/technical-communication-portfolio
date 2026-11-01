@@ -1,6 +1,6 @@
 # Internal Branch Operations: Administrative Librarian Runbook
 
-## 1. Managing Cross-City Inventory Routing (ILLR Processing)
+## Managing Cross-City Inventory Routing (ILLR Processing)
 When a physical book belonging to a different city branch is checked in, the system flags the transaction as a cross-city return. Administrative personnel must process these assets according to these specific logistical rules:
 
 ### Detailed Execution Steps:
@@ -10,7 +10,7 @@ When a physical book belonging to a different city branch is checked in, the sys
    * If the local reservation queue shows an active matching hold, select **Reassign Asset to Local Inventory**. Place the book on the local branch pickup shelf layout.
    * If no active hold exists, select **Route to Logistics Container**. Secure the asset within the designated shipping container to be routed home during the next scheduled transit loop.
 
-## 2. Reviewing Digital Book Acquisition Recommendations
+## Reviewing Digital Book Acquisition Recommendations
 Purchase recommendations for physical and electronic books submitted by patrons through the account dashboards must be cleared every Friday afternoon:
 
 1. Log into the administrative control center dashboard and navigate to **Collection Management** > **Purchase Requests**.
