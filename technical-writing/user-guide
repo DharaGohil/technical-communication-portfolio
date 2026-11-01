@@ -1,9 +1,53 @@
 # Patron User Manual: Navigating OmniLib House Features
 
-Welcome to the OmniLib House ecosystem! Our unified physical and digital network allows you to check out books, access high-quality event videos, and directly swap books with other readers, whether you're at home or traveling.
+Welcome to the OmniLib House ecosystem! Our unified physical and digital network allows you to borrow books across different cities, stream media instantly, and directly swap books with other readers, whether you're at home or traveling.
 
-## 1. Exchanging Books Directly with Other Readers (P2P Swaps)
-If you meet a reader who has a book you want to read, you can swap it directly face-to-face. This transfers the book's custody tracking status to your profile without requiring a visit to a library branch.
+
+## 1. Borrowing and Returning Physical Books
+
+OmniLib House features a centralized inventory network. This means your account workspace is active across all branches, allowing you to pick up and return books wherever you are.
+
+### A. Local Borrowing
+1. Log into your mobile application dashboard to search the centralized catalog.
+2. Filter the search by your **Current City Location** to confirm if the book is sitting on a local branch shelf.
+3. Visit the branch, retrieve the physical asset, and scan the inner cover barcode at any automated checkout kiosk.
+4. Your account will automatically show the asset as **Checked Out** with a standard **21-day borrow window**.
+
+### B. Inter-City Cross-Returns
+You do not need to bring a book back to the exact branch or city where you found it. If you borrow a book in *City A* (e.g., Mumbai) and travel to *City B* (e.g., Gandhinagar), you can return it there seamlessly.
+
+```text
+ [Borrow Book in City A] ──────> [Travel to New Location] ──────> [Drop Off at City B Branch]
+                                                                            │
+                                                                            ▼
+                                                                ILLR Automatically Tracks 
+                                                                 Asset and Updates State
+```
+
+1. Walk into any OmniLib House branch in your current city.
+2. Place the book directly into the automated return drop box or hand it to an on-duty librarian.
+3. The Inter-Library Logistics Router (ILLR) scans the item, automatically clears the book from your active account profile, and coordinates routing options behind the scenes to update the asset state.
+
+
+## 2. Instant Access to the Online Digital Library
+
+If you prefer reading on a tablet or listening on the move, you can bypass physical shelves entirely by accessing our centralized digital catalog.
+
+### A. Reading ePubs and PDFs Online
+1. Navigate to the **Digital Library Catalogs** panel inside your application portal.
+2. Select any electronic book file asset and click **Read Now**.
+3. The platform opens our clean, built-in e-reader application module. You can customize font scaling, switch to night mode, and bookmark your progress.
+4. Digital checkouts expire automatically after **14 days**, returning the license back to the cloud pool without any late fees.
+
+### B. Streaming Audiobooks Online
+1. Search the catalog and look for the **Audiobook Waveform** icon.
+2. Click **Listen Online** to activate the integrated system media playback layer.
+3. You can stream the audio narrative directly through your browser or mobile application interface. The platform tracks your precise playback timestamp automatically across devices.
+
+
+## 3. Exchanging Books Directly with Other Readers (P2P Swaps)
+
+If you meet a fellow reader who has a book you want to read, you can swap it directly face-to-face. This transfers the book's tracking status to your profile without requiring a visit to a physical library branch.
 
 ```text
 User A (Current Holder)            User B (New Borrower)
@@ -17,17 +61,17 @@ User A (Current Holder)            User B (New Borrower)
 ```
 
 ### Steps to Complete a Handshake Transfer:
-1. **Current Holder (User A):** Open the OmniLib House mobile application, navigate to **My Active Borrowed Books**, select the book you are giving away, and click **Initialize Peer Exchange**.
+1. **Current Holder (User A):** Open your application, navigate to **My Active Borrowed Books**, select the book you are giving away, and click **Initialize Peer Exchange**.
 2. Note the dynamic 6-digit verification code string shown on your screen (e.g., `441-209`).
 3. **New Borrower (User B):** Open your application dashboard page, select **Scan / Receive Peer Book**, and type in the 6-digit code provided by User A.
 4. The system validates your location parameters and instantly moves the book tracking registration into your account profile. 
 
-> 📅 **Borrowing Period Note:** When you accept a book swap, your borrow period restarts based on standard framework rules (default is **21 days**). You can drop off the book at *any* OmniLib House branch city location when you are done.
+> 📅 **Borrowing Period Note:** When you accept an ad-hoc book swap, your borrow period restarts based on standard framework rules (default is **21 days**). You can drop off the book at *any* OmniLib House branch city location when you are finished.
 
----
 
-## 2. Stream Video Records of Library Guest Events
-If you miss a live book signing or author Q&A event at any city branch, you can stream the full recording from your account dashboard.
+## 4. Streaming Video Records of Library Guest Events
+
+If you miss a live book signing, author panel, or Q&A event at any city branch, you can stream the full recording directly from your account dashboard.
 
 1. Navigate to the **Community & Events Workspace** tab inside the portal application interface.
 2. Browse through available recordings sorted by Author Name, City Location, or Subject Matter.
