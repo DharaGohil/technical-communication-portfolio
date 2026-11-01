@@ -1,13 +1,13 @@
 # Automated CI/CD Publishing Pipeline Configuration
 
-## 1. Workflow Architecture Overview
+## Workflow Architecture Overview
 Every pull request targeting the production documentation repository triggers an automated validation pipeline via GitHub Actions. Content cannot be merged into the production branch until all automated code quality gates pass successfully.
 
 ```text
 [Commit Pushed] ──> [Lint Checks] ──> [Link Validator] ──> [Build Dry-Run] ──> [Staging Deploy]
 ```
 
-## 2. GitHub Actions Workflow Configuration Matrix
+## GitHub Actions Workflow Configuration Matrix
 Below is the system file defining our automated compilation gates (`.github/workflows/docs-deploy.yml`):
 
 ```yaml
