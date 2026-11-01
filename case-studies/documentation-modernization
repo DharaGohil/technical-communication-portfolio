@@ -1,11 +1,11 @@
 # Case Study: Refactoring and Modernizing Content Operations in an Active Release Repository
 
-## 1. Project Overview & Scope
+## Project Overview & Scope
 * **Context:** The project involved restructuring a primary product repository to modernize its information architecture and sync it with active development sprints.
 * **Challenge:** The legacy folder setup was cluttered with deprecated system configurations, hardcoded formatting rules, and redundant structural manifest files, which routinely caused build failures in deployment pipelines.
 * **Solution:** Executed a clean structural refactoring, fixed broken relative references, stripped out old framework elements, and synchronized core document files with modern layout definitions.
 
-## 2. Refactoring Runbook & Execution Steps
+## Refactoring Runbook & Execution Steps
 
 ### Repository Branching & Workspace Preparation
 * **Upstream Synchronization:** Pulled the latest production codebase modifications locally to prevent merge conflicts.
