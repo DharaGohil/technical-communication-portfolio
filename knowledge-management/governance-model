@@ -1,13 +1,13 @@
 # Technical Content Governance & Lifecycle Management Model
 
-## 1. Document Lifecycle States
+## Document Lifecycle States
 To guarantee absolute factual precision, all customer-facing articles must cycle through this validated document lifecycle:
 
 ```text
 [Draft] ──> [Peer Technical Review] ──> [SME Validation] ──> [Published] ──> [Archived/Retired]
 ```
 
-## 2. Roles & Responsibility Matrix (RACI)
+## Roles & Responsibility Matrix (RACI)
 
 | Lifecycle Stage | Technical Writer | Software Engineer (SME) | Product Manager | Support Lead |
 | :--- | :--- | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ To guarantee absolute factual precision, all customer-facing articles must cycle
 | **Editorial Check** | Accountable (A) | Informed (I) | Informed (I) | Informed (I) |
 | **Final Sign-Off** | Responsible (R) | Consulted (C) | Accountable (A) | Informed (I) |
 
-## 3. Mandatory Review Cadences
+## Mandatory Review Cadences
 *   **Core API References:** Must be updated synchronously alongside every minor and major release cycle.
 *   **General Configuration Tasks:** Automatically flagged for review every **180 days** via automated issue trackers.
 *   **Troubleshooting Articles:** Reviewed whenever an article's helpfulness rating falls below **75%** on consumer platforms.
