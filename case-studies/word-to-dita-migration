@@ -1,11 +1,11 @@
 # Case Study: Migrating Enterprise Word Documentation to Structured DITA XML
 
-## 1. Project Overview & Scope
+## Project Overview & Scope
 * **Scale:** Comprehensive conversion tracker established to manage and log the migration lifecycle of 86 complex technical documents.
 * **Challenge:** Legacy operations relied on unstructured desktop publishing formats scattered across distinct product modules (Fault Management, Infrastructure, Performance, and Service Quality), resulting in formatting inconsistencies and zero content reuse.
 * **Solution:** Formulated a successful proof-of-concept utilizing automated schema transformation plugins to single-source content into a structured DITA XML taxonomy within a centralized version control repository.
 
-## 2. Phased Migration Workflow
+## Phased Migration Workflow
 
 ### Pre-Migration Planning & Tooling Prep
 * **Audit & Asset Tracking:** Developed a centralized master logging ecosystem to maintain strict status metrics for all target assets.
