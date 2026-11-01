@@ -4,7 +4,7 @@ This guide helps library staff, support teams, and system admins quickly fix the
 
 ---
 
-## 1. Quick Problem Finder (Diagnostic Matrix)
+## Quick Problem Finder (Diagnostic Matrix)
 
 | What is happening? | Error Code | Why is it happening? | Where to look for logs |
 | :--- | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ This guide helps library staff, support teams, and system admins quickly fix the
 
 ---
 
-## 2. Step-by-Step Fixes
+## Step-by-Step Fixes
 
 ### Fix 1: Solving Book Swap Timeouts (`ERR_DCTP_EXPIRED_TOKEN`)
 
