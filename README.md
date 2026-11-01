@@ -76,7 +76,7 @@ Real-world documentation transformation approaches based on professional experie
 
 ## 🏆 Certifications & Professional Development
 
-- Microsoft Azure Fundamentals
+- [Microsoft Azure Fundamentals](certifications/Microsoft-azure.pdf) {:target="_blank"}
 - IBM Design Thinking Practitioner
 - Agile Development Practices
 - Editing and Proofreading Made Simple
