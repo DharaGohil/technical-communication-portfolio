@@ -1,9 +1,9 @@
 # Architectural Specification: OmniLib House Centralized Topology
 
-## 1. System Design Philosophy
+## System Design Philosophy
 OmniLib House functions on a centralized relational network state engine integrated with distributed streaming networks. This model decouples data tracking from localized library servers, enabling consistent data state synchronization during cross-city physical book routing, digital catalog querying, and direct user-to-user custody exchanges.
 
-## 2. Core Functional Subsystems
+## Core Functional Subsystems
 
 ```text
      +--------------------------------------------------------+
@@ -38,7 +38,7 @@ The DCTP allows face-to-face peer book exchanges between traveling or local user
 1. **Initiator Token:** The current book holder requests a time-locked token (`TTL: 300 seconds`).
 2. **Receiver Acknowledgment:** The new borrower inputs or scans the payload token, executing a secure, atomic state update inside the central ledger.
 
-## 3. Core Relational Database Schemas
+## Core Relational Database Schemas
 
 ### Physical Asset Ledger (`physical_assets`)
 ```sql
