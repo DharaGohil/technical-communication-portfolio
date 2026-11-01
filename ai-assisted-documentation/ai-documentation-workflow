@@ -1,9 +1,9 @@
 # Human-in-the-Loop AI Documentation Lifecycle Workflow
 
-## 1. Workflow Philosophy
+## Workflow Philosophy
 Artificial Intelligence is a powerful optimization accelerator, not an absolute automated author. This document defines our human-in-the-loop lifecycle, ensuring that all AI-generated technical content undergoes strict engineering verification, structural validation, and stylistic editing before reaching production branches.
 
-## 2. Integrated AI Content Lifecycle Pipeline
+## Integrated AI Content Lifecycle Pipeline
 
 ```text
 [Raw Source Material / Jira Data]
@@ -21,7 +21,7 @@ Artificial Intelligence is a powerful optimization accelerator, not an absolute 
 [Production Branch Deployment]
 ```
 
-## 3. Step-by-Step Execution Phases
+## Step-by-Step Execution Phases
 
 ### Phase 1: Context Gathering & Prompt Preparation
 Writers extract raw technical inputs from Jira user stories, developer code comments, or recorded technical review sessions. This data is combined with standardized organizational templates to establish explicit context boundaries.
