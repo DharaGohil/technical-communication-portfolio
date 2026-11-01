@@ -78,10 +78,18 @@ Real-world documentation transformation approaches based on professional experie
 
 ## 🏆 Certifications & Professional Development
 
+- [Best Practices in Document Management](./certifications/best-practices-in-document-management.pdf){:target="_blank"}
+- [Cursor FullStack Development with Vibe Coding](certifications/cursor-fullstack-with-vibe-coding.pdf){:target="_blank"}
+- [Editing and Proofreading Made Simple](certifications/editing-and-proofreading-made-simple.pdf){:target="_blank"}
+- [Google AI for Brainstorming and Planning](certifications/google-ai-for-brainstorming-and-planning.pdf){:target="_blank"}
+- [Google AI Fundamentals](certifications/google-ai-fundamentals.pdf){:target="_blank"}
+- [Information Architecture (AI) Fundamentals](certifications/information-architecture-fundamentals.pdf){:target="_blank"}
+- [Introduction to Technical Writing](certifications/intro-to-tech-writing.pdf){:target="_blank"}
+- [Introduction to Cloud Computing](certifications/intro-to-cloud-computing.pdf){:target="_blank"}
+- [Learn API Documentation with JSON and XML](certifications/api-writing-json-xml-linkedin.pdf){:target="_blank"}
+- [Learn API Technical Writing for REST for Writers](certifications/api-writing-rest-udemy.pdf){:target="_blank"}
+- [Learn API Technical Writing for JSON and XML for Writers](certifications/api-writing-json-xml-Udemy.pdf){:target="_blank"}
 - [Microsoft Azure Fundamentals](certifications/Microsoft-azure.pdf){:target="_blank"}
-- IBM Design Thinking Practitioner
-- Agile Development Practices
-- Editing and Proofreading Made Simple
 
 ---
 
