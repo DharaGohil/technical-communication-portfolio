@@ -2,7 +2,7 @@
 
 This document details the environment installation process for the **OmniLib House** platform. This setup provides branch administrators and operations engineers with the instructions required to launch a local instance of the multi-city library network.
 
-## 1. System Components
+## System Components
 Before running setup commands, the core operational components of OmniLib House must be understood:
 
 *   **The Execution Engine (Python 3.11+):** The primary runtime environment responsible for processing business rules, user accounts, and cross-city routing parameters.
@@ -10,7 +10,7 @@ Before running setup commands, the core operational components of OmniLib House 
 *   **The Volatile Caching Layer (Redis 7.0):** A high-speed temporary memory broker that stores active peer exchange verification codes and handles real-time chat data.
 *   **The Media Storage Locker (Cloud Object Storage):** The digital repository where large files, including author event recordings, ePub books, and audiobook audio tracks, are stored.
 
-## 2. Step-by-Step Setup Instructions
+## Step-by-Step Setup Instructions
 
 ### Step 1: Initialize the Workspace Folder
 Open the terminal interface. Create a new directory for the OmniLib House source files, and navigate into that path:
