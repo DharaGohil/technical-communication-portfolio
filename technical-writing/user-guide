@@ -1,53 +1,34 @@
-# User Guide: Enforcing Role-Based Multi-Factor Authentication (MFA)
+# Patron User Manual: Navigating OmniLib House Features
 
-## 1. System Overview
-This user guide provides instructions for system administrators to activate, configure, and enforce Multi-Factor Authentication (MFA) within the Enterprise Control Panel. Implementing these steps safeguards cloud environments by requiring a secondary verification layer during user authentication.
+Welcome to the OmniLib House ecosystem! Our unified physical and digital network allows you to check out books, access high-quality event videos, and directly swap books with other readers, whether you're at home or traveling.
 
-### Prerequisites
-Before initiating configuration, verify that the environment satisfies the following requirements:
-* The user account is assigned the `Global Administrator` role.
-* The organization is on an enterprise-tier subscription.
-* Authorized team members have access to a Time-Based One-Time Password (TOTP) application (e.g., Google Authenticator) on a mobile device.
+## 1. Exchanging Books Directly with Other Readers (P2P Swaps)
+If you meet a reader who has a book you want to read, you can swap it directly face-to-face. This transfers the book's custody tracking status to your profile without requiring a visit to a library branch.
 
-## 2. Configuring Global Identity Provider Settings
-
-The user must define global authentication channels before mandating security requirements for specific user roles.
-Perform the following steps:
-
-1. Authenticate and log into the **Enterprise Control Panel**.
-2. From the primary sidebar navigation menu, open **System Settings** > **Security Governance** > **Authentication Methods**.
-3. Locate the *Multi-Factor Configuration Options* block and switch the **MFA Master Toggle** to `ENABLED`.
-4. Choose a primary authentication method from the available options:
-   * **Authenticator Application (TOTP)** (Industry Standard / Recommended)
-   * **SMS Verification Gateway** (Requires an active, pre-configured communication channel link)
-5. Select **Save Policy Configuration**.
-
-### System State Validation
-After saving the changes, the internal system architecture updates its global authentication policies. Verify the operational status of the gateway by reviewing the following state response properties:
-
-```json
-{
-  "system_policy": {
-    "mfa_enforcement": "active",
-    "supported_verification_mechanisms": ["totp_app"],
-    "policy_updated_timestamp": "2026-11-01T12:00:00Z"
-  }
-}
+```text
+User A (Current Holder)            User B (New Borrower)
+  [Generate Sync Token]             [Input Sync Token]
+          │                                  │
+          ▼                                  ▼
+   Provides Code String  ─────────>  Submits to Account Portal
+                                             │
+                                             ▼
+                               [Custody Shift Successfully Logged]
 ```
 
-## 3. Applying MFA Mandates to User Roles
+### Steps to Complete a Handshake Transfer:
+1. **Current Holder (User A):** Open the OmniLib House mobile application, navigate to **My Active Borrowed Books**, select the book you are giving away, and click **Initialize Peer Exchange**.
+2. Note the dynamic 6-digit verification code string shown on your screen (e.g., `441-209`).
+3. **New Borrower (User B):** Open your application dashboard page, select **Scan / Receive Peer Book**, and type in the 6-digit code provided by User A.
+4. The system validates your location parameters and instantly moves the book tracking registration into your account profile. 
 
-Once the global authentication settings are active, configure individual security requirements based on the organization's user groups.
+> 📅 **Borrowing Period Note:** When you accept a book swap, your borrow period restarts based on standard framework rules (default is **21 days**). You can drop off the book at *any* OmniLib House branch city location when you are done.
 
-1. Navigate to **Identity & Access** > **Role Management Matrix**.
-2. Select the specific operational group to modify (for example, choose `Financial Administrator`).
-3. Scroll to the *Access Security Controls* panel and select the checkbox labeled **Mandate MFA for Session Initialization**.
-4. Define the **Onboarding Grace Window** (The default system setting is `48 hours`). This setting provides users with a dedicated timeframe to register their external device upon their next login attempt.
-5. Click **Apply Changes to Role**.
+---
 
-> ⚠️ **Critical Operational Notice:** Setting the onboarding window to immediate enforcement will instantly drop all active, unverified sessions for the targeted user group. To prevent operational disruptions, coordinate this change with the internal engineering and support leads prior to deployment.
+## 2. Stream Video Records of Library Guest Events
+If you miss a live book signing or author Q&A event at any city branch, you can stream the full recording from your account dashboard.
 
-
-
-
-[⬅ Back to Technical Writing](../README.md)
+1. Navigate to the **Community & Events Workspace** tab inside the portal application interface.
+2. Browse through available recordings sorted by Author Name, City Location, or Subject Matter.
+3. Click the **Stream Media** icon layer to open our built-in video streaming player. You can watch the video immediately or bookmark it to your favorites checklist folder.
