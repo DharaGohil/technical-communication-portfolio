@@ -22,9 +22,9 @@ Demonstrated success leading documentation initiatives for complex enterprise pr
 
 Documentation project created for an imaginary **OmniLib House** library system demonstrating structured authoring, information design, and user-focused documentation.
 
-[Project Overview](technical-writing/readme.md){:target="_blank"}
+[Project Overview](/technical-writing/readme.md){:target="_blank"}
 
-- [Architecture Specification](./technical-writing/architecture-spec.md){:target="_blank"}
+- [Architecture Specification](/technical-writing/architecture-spec.md){:target="_blank"}
 - [API Reference Guide](technical-writing/api-reference.md){:target="_blank"}
 - [Installation Guide](technical-writing/installation-ops-guide.md){:target="_blank"}
 - [User Guide](technical-writing/user-guide.md){:target="_blank"}
@@ -78,11 +78,10 @@ Real-world documentation transformation approaches based on professional experie
 
 ## 🏆 Certifications & Professional Development
 
-- [Microsoft Azure Fundamentals](certifications/Microsoft-azure.pdf){:target="_blank"}
+- [Microsoft Azure Fundamentals](/certifications/Microsoft-azure.pdf){:target="_blank"}
 - IBM Design Thinking Practitioner
 - Agile Development Practices
 - Editing and Proofreading Made Simple
-- 
 
 ---
 
