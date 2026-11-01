@@ -22,6 +22,8 @@ Demonstrated success leading documentation initiatives for complex enterprise pr
 
 Documentation project created for an imaginary **OmniLib House** library system demonstrating structured authoring, information design, and user-focused documentation.
 
+[Project Overview](technical-writing/readme.md){:target="_blank"}
+
 - [Architecture Specification](technical-writing/architecture-spec.md){:target="_blank"}
 - [API Reference Guide](technical-writing/api-reference.md){:target="_blank"}
 - [Installation Guide](technical-writing/installation-ops-guide.md){:target="_blank"}
