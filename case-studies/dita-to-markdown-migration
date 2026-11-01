@@ -1,11 +1,11 @@
 # Case Study: Migrating Structured DITA XML to a Git-Driven Docs-as-Code Workflow
 
-## 1. Project Overview & Scope
+## Project Overview & Scope
 * **Scale:** Migration of roughly 20 core enterprise document frameworks from a heavy XML paradigm into flat, lightweight Markdown configurations.
 * **Challenge:** Engineering velocity routinely outpaced documentation lifecycles. Traditional XML authoring suites created technical silos, preventing cross-functional software developers and product owners from contributing directly.
 * **Solution:** Orchestrated an end-to-end transformation framework using open-source parsing engines to convert single-source XML schemas into standard Markdown, deploying them into a Git-based version control ecosystem.
 
-## 2. Technical Migration Lifecycle
+## Technical Migration Lifecycle
 
 ### Pre-Migration Readiness
 * **Repository Architecture:** Collaborated with DevOps infrastructure engineers to establish dedicated version control repositories for each document framework along with proper team access permissions.
