@@ -20,21 +20,15 @@ Demonstrated success leading documentation initiatives for complex enterprise pr
 
 ## 📘 Technical Writing
 
-Documentation samples demonstrating structured authoring, information design, and user-focused documentation.
+Documentation project created for an imaginary **OmniLib House** library system demonstrating structured authoring, information design, and user-focused documentation.
 
+- [Architecture Specification](technical-writing/architecture-spec.md){:target="_blank"}
+- [API Reference Guide](technical-writing/api-reference.md)
+- [Installation Guide](technical-writing/installation-ops-guide.md)
 - [User Guide](technical-writing/user-guide.md)
-- [Installation Guide](technical-writing/installation-guide.md)
+- [Librarian Runbook](technical-writing/librarian-runbook.md)
 - [Troubleshooting Guide](technical-writing/troubleshooting-guide.md)
-
----
-
-## 🔌 API Documentation
-
-Examples of developer documentation and API reference content.
-
-- [Getting Started](api-documentation/getting-started.md)
-- [API Reference](api-documentation/api-reference.md)
-- [Error Codes](api-documentation/error-codes.md)
+- [Release Notes](technical-writing/release-notes.md)
 
 ---
 
@@ -43,7 +37,7 @@ Examples of developer documentation and API reference content.
 Knowledge architecture, taxonomy, governance, and content organization examples.
 
 - [Knowledge Base Structure](knowledge-management/knowledge-base-structure.md)
-- [Taxonomy Design](knowledge-management/taxonomy.md)
+- [Taxonomy Design](knowledge-management/taxonomy-design.md)
 - [Governance Model](knowledge-management/governance-model.md)
 
 ---
@@ -66,7 +60,7 @@ Examples of responsible AI usage in technical communication workflows.
 - [AI Documentation Workflow](ai-assisted-documentation/workflow.md)
 - [Prompt Library](ai-assisted-documentation/prompt-library.md)
 - [Review Process](ai-assisted-documentation/review-process.md)
-- [Agentic AI Review](ai-assisted-documentation/agentic-review.md)
+- [Agentic AI Review](ai-assisted-documentation/agentic-ai-review.md)
 
 ---
 
@@ -77,7 +71,6 @@ Real-world documentation transformation approaches based on professional experie
 - [Documentation Modernization](case-studies/documentation-modernization.md)
 - [Word-to-DITA Migration](case-studies/word-to-dita-migration.md)
 - [DITA-to-Markdown Migration](case-studies/dita-to-markdown-migration.md)
-- [Knowledge Management Transformation](case-studies/knowledge-management.md)
 
 ---
 
