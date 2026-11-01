@@ -1,9 +1,9 @@
 # Quality Assurance & Human Verification Guidelines for AI Content
 
-## 1. Core Verification Manifesto
+## Core Verification Manifesto
 Any documentation file created or updated with the assistance of generative artificial intelligence models must pass a manual review process before it can be merged into production tracking branches. Automatic code merges of unchecked text drafts are strictly forbidden.
 
-## 2. Mandatory Verification Checklists
+## Mandatory Verification Checklists
 
 ### A. Technical Integrity & Accuracy Check
 * [ ] Verify that every command line snippet (`bash`, `yaml`, etc.) executes successfully without syntax errors.
@@ -19,5 +19,5 @@ Any documentation file created or updated with the assistance of generative arti
 * [ ] Verify that all UI elements mentioned in text instructions (buttons, dropdowns, navigation paths) match actual software UI strings.
 * [ ] Ensure all sentences are written using the second-person perspective ("you") and feature active voice constructions.
 
-## 3. Discrepancy Escalation Protocol
+## Discrepancy Escalation Protocol
 If an AI-assisted draft contains major structural errors or repeats formatting mistakes, the technical communicator must update the prompt template rules or provide better context logs to refine future outputs.
