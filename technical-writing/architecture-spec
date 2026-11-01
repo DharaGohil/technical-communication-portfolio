@@ -1,0 +1,65 @@
+# Architectural Specification: OmniLib House Centralized Topology
+
+## 1. System Design Philosophy
+OmniLib House functions on a centralized relational network state engine integrated with distributed streaming networks. This model decouples data tracking from localized library servers, enabling consistent data state synchronization during cross-city physical book routing, digital catalog querying, and direct user-to-user custody exchanges.
+
+## 2. Core Functional Subsystems
+
+```text
+     +--------------------------------------------------------+
+
+     |                  Central API Gateway                   |
+     +--------------------------------------------------------+
+
+         |                        |                       |
+         ▼                        ▼                       ▼
++-----------------+      +-----------------+     +-----------------+
+
+| Inter-Library   |      | Decentralized   |     | Event Streaming |
+| Logistics Router|      | Custody Transfer|     | Subsystem (ESS) |
+|     (ILLR)      |      | Protocol (DCTP) |     +-----------------+
++-----------------+      +-----------------+              |
+
+         |                        |                       ▼
+         +------------------------+------------> [Global CDN Buffers]
+         |
+         ▼
++------------------------------------------------------------------+
+
+|               Central Relational Database Ledger                 |
++------------------------------------------------------------------+
+```
+
+### A. Inter-Library Logistics Router (ILLR)
+The ILLR handles physical books dropped off outside their home branches. When a book native to *City A* is scanned into *City B*, the ILLR flags the book status as `In_Transit_Internal`. It then calculates inventory distribution needs across all network branches to decide whether the book should be shipped home or reassigned to a new city branch.
+
+### B. Decentralized Custody Transfer Protocol (DCTP)
+The DCTP allows face-to-face peer book exchanges between traveling or local users without library intervention. To prevent systemic fraud, custody handshakes require dual-factor validation:
+1. **Initiator Token:** The current book holder requests a time-locked token (`TTL: 300 seconds`).
+2. **Receiver Acknowledgment:** The new borrower inputs or scans the payload token, executing a secure, atomic state update inside the central ledger.
+
+## 3. Core Relational Database Schemas
+
+### Physical Asset Ledger (`physical_assets`)
+```sql
+CREATE TABLE physical_assets (
+    asset_id VARCHAR(64) PRIMARY KEY,
+    isbn_identifier VARCHAR(13) NOT NULL,
+    home_branch_city VARCHAR(50) NOT NULL,
+    current_branch_city VARCHAR(50) NOT NULL,
+    operational_status VARCHAR(30) CHECK (operational_status IN ('available', 'checked_out', 'in_transit', 'p2p_hold', 'decommissioned')),
+    assigned_holder_id VARCHAR(64) REFERENCES user_profiles(account_id)
+);
+```
+
+### Peer Exchange Ledger (`p2p_exchange_history`)
+```sql
+CREATE TABLE p2p_exchange_history (
+    transaction_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    asset_id VARCHAR(64) REFERENCES physical_assets(asset_id),
+    sender_account_id VARCHAR(64) NOT NULL,
+    receiver_account_id VARCHAR(64) NOT NULL,
+    gps_coordinates_verification VARCHAR(100),
+    timestamp_completed TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+```
